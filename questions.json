@@ -1,0 +1,192 @@
+{
+  "heading": "GSG4Math_Division Using Equal Grouping",
+  "topics": [
+    {
+      "heading": "Division Using Equal Grouping",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "The traveller shows Arina and Jenny a picture of supplies arranged into equal groups.<br><img width='75%' src='./assests/images/question/1.png'><br>The model has 20 water bottles divided into 2 equal groups.<br>There are ______ water bottles in each group.<br>What number should go in the blank box inside the figure."
+    ],
+    "input": [""],
+    "answer": ["10"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "The traveller shows another picture with a blank box inside the figure.<br><img width='50%' src='./assests/images/question/2.png'><br>The model has 42 fruits divided into 7 equal groups.<br>There are ______ fruits in each group.<br>What number should go in the blank box?"
+    ],
+    "input": [""],
+    "answer": ["6"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Further along the journey, the traveller presents one more picture.<br><img width='50%' src='./assests/images/question/4.png'><br>The model has 35 maps divided into 5 equal groups.<br>There are ______ maps in each group.<br>Fill in the missing number."
+    ],
+    "input": [""],
+    "answer":[ "7"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "The traveller asks Arina to look carefully at the picture.<br>How many equal groups are shown in the figure?"
+    ],
+    "options": [
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "9" },
+      { "text": "10" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "The traveller shows another picture of supplies arranged into equal groups.<br>How many equal groups are shown in the figure?"
+    ],
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "13" },
+      { "text": "14" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "The traveller points to one more picture and asks Arina to study it carefully.<br>How many equal groups are shown in the figure?"
+    ],
+    "options": [
+      { "text": "15" },
+      { "text": "14" },
+      { "text": "4" },
+      { "text": "3" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "The traveller asks Arina to describe what the picture shows.<br>Which statement correctly describes the figure?"
+    ],
+    "options": [
+      { "text": "There are 4 equal groups with 7 items in each group." },
+      { "text": "There are 5 equal groups with 6 items in each group." },
+      { "text": "There are 6 equal groups with 4 items in each group." },
+      { "text": "The groups do not have the same number of items." }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "The traveller shows Jenny another picture.<br>Which statement correctly describes the figure?"
+    ],
+    "options": [
+      { "text": "There are 6 equal groups with 8 items in each group." },
+      { "text": "There are 5 equal groups with 11 items in each group." },
+      { "text": "There are 11 equal groups with 5 items in each group." },
+      { "text": "The figure does not show equal groups." }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "The traveller shows Arina and Jenny the picture of 24 juice boxes.<br>Each crate can hold 6 juice boxes.<br>Jenny says they will need 3 crates. Arina says they will need 4 crates.<br>Who is correct?"
+    ],
+    "options": [
+      { "text": "Jenny" },
+      { "text": "Arina" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/13.png"
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "The traveller shows another picture.<br>The picture shows 21 snack packs, with 3 packs in each box.<br>Jenny says they will need 6 boxes. Arina says they will need 7 boxes.<br>Who is correct?"
+    ],
+    "options": [
+      { "text": "Jenny" },
+      { "text": "Arina" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "The traveller asks Arina and Jenny to study the picture carefully.<br>The picture shows items arranged into equal groups.<br>Which division sentence matches the figure?"
+    ],
+    "options": [
+      { "text": "70 ÷ 7 = 10" },
+      { "text": "72 ÷ 6 = 12" },
+      { "text": "72 ÷ 6 = 11" },
+      { "text": "12 ÷ 6 = 72" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/15.png"
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "The traveller shows another picture. Arina and Jenny look at how the items are grouped.<br>Which division sentence matches the figure?"
+    ],
+    "options": [
+      { "text": "64 ÷ 8 = 8" },
+      { "text": "64 ÷ 7 = 8" },
+      { "text": "56 ÷ 8 = 7" },
+      { "text": "56 ÷ 7 = 9" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/16.png"
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "The traveller shows Arina and Jenny the picture.<br>The picture shows 16 items arranged into 3 groups.<br>Is equal grouping possible?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/17.png"
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "The traveller shows another picture.<br>The picture shows 35 items arranged into 7 groups.<br>Is equal grouping possible?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/18.png"
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Before moving on, the traveller shows one last picture.<br>The picture shows 36 items arranged into 4 groups.<br>Is equal grouping possible?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/19.png"
+  }
+]
+    }
+  ]
+}
